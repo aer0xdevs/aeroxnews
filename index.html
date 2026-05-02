@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AEROX NEWS | Daily Tech News</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="favicon-rounded.png"
+    />
+    <link rel="shortcut icon" href="favicon-rounded.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="#" aria-label="AEROX NEWS">
+          <img class="logo-light" src="black logo.svg" alt="AEROX NEWS logo" />
+          <img class="logo-dark" src="white logo.svg" alt="AEROX NEWS logo" />
+          <span>AEROX NEWS</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <ul class="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+          </ul>
+        </nav>
+        <button
+          id="themeToggle"
+          class="theme-toggle"
+          aria-label="Toggle dark mode"
+        >
+          Dark
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container">
+          <article class="hero-feature">
+            <p class="tag">LIVE TECH BRIEFING</p>
+            <h1>Professional daily updates for coding and technology</h1>
+            <p>
+              Stay informed with fresh headlines from software engineering, AI,
+              startups, cloud platforms, and modern hardware.
+            </p>
+            <a href="#latest" class="btn">Explore Live News</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="latest" class="section container">
+        <div class="section-head">
+          <h2>Latest in Technology</h2>
+          <p>
+            Automatically refreshed stories with direct links to full articles.
+          </p>
+          <p id="newsStatus" class="news-status">Loading live headlines...</p>
+        </div>
+        <div id="newsGrid" class="card-grid"></div>
+      </section>
+
+      <section id="about" class="section container">
+        <div class="section-head">
+          <h2>About Us</h2>
+        </div>
+        <article class="about-card">
+          <div class="about-avatar-wrap" aria-hidden="true">
+            <img class="about-avatar" src="icon.png" alt="" />
+          </div>
+          <div class="about-content">
+            <p class="about-label">OUR PROFILE</p>
+            <h3>AERO X</h3>
+            <p>
+              AERO X is dedicated to sharing technology in a simple and practical
+              way. We cover tools, trends, and ideas that shape the digital world,
+              making tech accessible and useful for learners.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; <span id="year"></span> AEROX NEWS. All rights reserved.</p>
+        <p>Built for readers who love coding and technology.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
